@@ -1,7 +1,7 @@
 // Access gate — collects role (required) + optional email/org before entry.
 // Submissions are sent to the Formspree endpoint below and also logged
 // once per browser via localStorage so a visitor isn't asked twice.
-const ACCESS_FORM_ENDPOINT = "https://formspree.io/f/xdeoengg";
+const ACCESS_FORM_ENDPOINT = "https://formspree.io/f/xkjggpkk";
 const ACCESS_STORAGE_KEY = "gfmAccessGranted";
 
 (function setupAccessGate() {

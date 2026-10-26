@@ -4,9 +4,9 @@
   --orange: #ef9b5b;
   --yellow: #f7d565;
   --spicy: #d9622b;
-  --bg: #ffffff;
+  --bg: #fff8dc;
   --ink: #26312f;
-  --paper: #fbfaf7;
+  --paper: #fffdf3;
   --border: #e7e2d8;
   --radius: 18px;
 }
@@ -136,7 +136,7 @@ header.site-header {
 
 .org-tagline {
   max-width: 380px;
-  margin: 6px auto 0;
+  margin: 14px auto 0;
   color: var(--teal);
   font-weight: 600;
   font-size: 0.92rem;

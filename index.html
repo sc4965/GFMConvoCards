@@ -10,7 +10,7 @@
 
 <div id="accessGate" class="access-gate">
   <div class="access-card">
-    <img class="sun-logo" src="logo.png" alt="GoodforMEdia">
+    <img class="sun-logo" src="logo-mark.png" alt="GoodforMEdia">
     <h2>Welcome! Just a couple quick questions</h2>
     <p class="access-lede">
       Before you dive into the deck, help us understand who's using it.
@@ -26,11 +26,11 @@
           <option value="other">Other</option>
         </select>
       </label>
-      <label for="accessEmail">Email (optional)
-        <input type="email" id="accessEmail" placeholder="you@example.com">
+      <label for="accessEmail">Email *
+        <input type="email" id="accessEmail" placeholder="you@example.com" required>
       </label>
-      <label for="accessOrg">Organization (optional)
-        <input type="text" id="accessOrg" placeholder="School, clinic, or organization name">
+      <label for="accessOrg">Organization *
+        <input type="text" id="accessOrg" placeholder="School, clinic, organization — or “None”" required pattern=".*\S.*" title="Please enter your organization (or “None”)">
       </label>
       <button type="submit" class="btn btn-primary">Enter the Deck</button>
     </form>
@@ -41,7 +41,7 @@
 <div class="wrap">
 
   <header class="site-header">
-    <img class="sun-logo" src="logo.png" alt="GoodforMEdia">
+    <img class="sun-logo" src="logo-mark.png" alt="GoodforMEdia">
     <p class="org-tagline">A youth-led platform that promotes healthy digital habits and safer tech design.</p>
   </header>
 
